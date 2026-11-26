@@ -5,6 +5,7 @@ namespace Gym_Mangement_System.Entities
 {
     public class memberShip
     {
+        //
         public int Id { get; set; }
         [Required] public int MemberId { get; set; }
         public Member? Member { get; set; }
