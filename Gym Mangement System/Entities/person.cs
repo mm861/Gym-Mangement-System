@@ -11,6 +11,6 @@ namespace Gym_Mangement_System.Entities
         [StringLength(11, MinimumLength = 11)] public string Phone { get; set; } = string.Empty;
         [DataType(DataType.Date)] public DateTime? DateOfBirth { get; set; }
         [StringLength(20)] public string? Gender { get; set; }
-        public Address Address { get; set; } = new();
+        public Address Address { get; set; } = new();//
     }
 }

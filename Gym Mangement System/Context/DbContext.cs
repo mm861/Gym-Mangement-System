@@ -33,5 +33,5 @@ namespace Gym_Mangement_System.Context
             modelBuilder.Entity<Membership>().HasOne(x => x.Plan).WithMany(x => x.Memberships).HasForeignKey(x => x.PlanId).OnDelete(DeleteBehavior.Restrict);
         }
     }
-
+//
 }
